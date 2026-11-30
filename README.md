@@ -5,4 +5,4 @@ Les mesures expérimentales sont enregistrées dans le fichier data/raw/croissan
 Licence
 Ce projet est distribué sous licence MIT (LICENSE).
 Méthode
-Le taux de croissance est calculé sur la phase exponentielle
+Le taux de croissance est calculé sur la phase exponentielle.
