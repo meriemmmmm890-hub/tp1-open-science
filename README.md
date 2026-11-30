@@ -4,4 +4,5 @@ Données brutes
 Les mesures expérimentales sont enregistrées dans le fichier data/raw/croissance.csv sur une période de 0 à 12 heures.
 Licence
 Ce projet est distribué sous licence MIT (LICENSE).
-
+Méthode
+Le taux de croissance est calculé sur la phase exponentielle
