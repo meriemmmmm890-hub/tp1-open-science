@@ -6,3 +6,4 @@ Licence
 Ce projet est distribué sous licence MIT (LICENSE).
 Méthode
 Le taux de croissance est calculé sur la phase exponentielle.
+Auteur : Azzaz Meriem
